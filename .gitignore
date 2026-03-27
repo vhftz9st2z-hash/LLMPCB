@@ -1,0 +1,2 @@
+# Ignore PDFs stored under the local paper/library directory.
+library/**/*.pdf
