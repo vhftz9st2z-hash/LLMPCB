@@ -1,0 +1,29 @@
+{
+  "machine_name": "your_machine",
+  "process": "IJP",
+  "supported_materials": ["conductive_ink", "dielectric_ink"],
+  "supported_substrates": ["PI", "PET", "glass", "aluminum"],
+  "max_print_area_mm": {
+    "x": 100.0,
+    "y": 200.0,
+    "z": 100.0
+  },
+  "motion_limits": {
+    "x_speed_mm_s": 100.0,
+    "y_speed_mm_s": 50.0,
+    "z_speed_mm_s": 30.0
+  },
+  "print_limits": {
+    "max_print_speed_mm_s": 50.0,
+    "head_gap_mm_min": 1.0,
+    "head_gap_mm_max": 5.0,
+    "substrate_temp_c_min": 30.0,
+    "substrate_temp_c_max": 100.0,
+    "negative_pressure_pa_default": 700.0
+  },
+  "curing_modules": ["UV", "NIR", "oven"],
+  "input_formats": ["DXF", "Gerber", "STEP", "STP"],
+  "notes": [
+    "Replace these values with your actual machine specification."
+  ]
+}
